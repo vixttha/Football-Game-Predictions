@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
   "id": "FEAT-000007",
-  "title": "Historical store",
-  "summary": "Proposed foundational system; implementation not authorized.",
+  "title": "Roster engine",
+  "summary": "FS-07: proposed foundational system; implementation not authorized.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
-  "idea_ids": [],
+  "idea_ids": [
+    "IDEA-000004"
+  ],
   "acceptance_criteria": [
     "Define and ratify subsystem contracts before implementation."
   ],

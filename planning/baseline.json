@@ -788,164 +788,164 @@
   ],
   "systems": [
     {
-      "id": "SYS-01",
-      "title": "Provider adapters",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-01",
+      "title": "Data acquisition",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-02",
-      "title": "Ingestion",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-02",
+      "title": "Data normalization",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-03",
-      "title": "Provenance",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-03",
+      "title": "Evidence verification",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-04",
-      "title": "Conflict reconciliation",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-04",
+      "title": "Team registry",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-05",
-      "title": "Temporal snapshots",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-05",
+      "title": "Player registry",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-06",
-      "title": "Identity registry",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-06",
+      "title": "Historical library",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-07",
-      "title": "Historical store",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-07",
+      "title": "Roster engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-08",
-      "title": "Team profiles",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-08",
+      "title": "Injury engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-09",
-      "title": "Player profiles",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-09",
+      "title": "Player profiling",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-10",
-      "title": "Roster eligibility",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-10",
+      "title": "Coaching engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-11",
-      "title": "Depth charts",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-11",
+      "title": "Offensive engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-12",
-      "title": "Injury scenarios",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-12",
+      "title": "Defensive engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-13",
-      "title": "Rules engine",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-13",
+      "title": "Matchup engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-14",
-      "title": "Coaching",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-14",
+      "title": "Formation engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-15",
+      "id": "FS-15",
       "title": "Play selection",
-      "status": "proposed inventory; not separately ratified"
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-16",
-      "title": "Passing",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-16",
+      "title": "Passing engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-17",
-      "title": "Rushing",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-17",
+      "title": "Rushing engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-18",
-      "title": "Receiving",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-18",
+      "title": "Receiving engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-19",
-      "title": "Defense",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-19",
+      "title": "Blocking engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-20",
-      "title": "Personnel",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-20",
+      "title": "Coverage engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-21",
-      "title": "Matchups",
-      "status": "proposed inventory; not separately ratified"
-    },
-    {
-      "id": "SYS-22",
+      "id": "FS-21",
       "title": "Special teams",
-      "status": "proposed inventory; not separately ratified"
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-23",
-      "title": "Environment",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-22",
+      "title": "Penalty engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-24",
-      "title": "Fatigue",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-23",
+      "title": "Fatigue engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-25",
-      "title": "Clock and game state",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-24",
+      "title": "Environmental engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-26",
-      "title": "Random streams",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-25",
+      "title": "Football rules engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-27",
-      "title": "Parallel scheduler",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-26",
+      "title": "Clock engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-28",
-      "title": "Checkpoint recovery",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-27",
+      "title": "Game state engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-29",
-      "title": "Aggregation",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-28",
+      "title": "Simulation scheduler",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-30",
-      "title": "Backtesting",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-29",
+      "title": "Statistical engine",
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-31",
+      "id": "FS-30",
+      "title": "Prediction verification",
+      "status": "proposed architecture inventory"
+    },
+    {
+      "id": "FS-31",
       "title": "Prediction library",
-      "status": "proposed inventory; not separately ratified"
+      "status": "proposed architecture inventory"
     },
     {
-      "id": "SYS-32",
-      "title": "Interfaces and exports",
-      "status": "proposed inventory; not separately ratified"
+      "id": "FS-32",
+      "title": "Visualization engine",
+      "status": "proposed architecture inventory"
     }
   ]
 }

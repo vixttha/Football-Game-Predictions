@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
   "id": "FEAT-000006",
-  "title": "Identity registry",
-  "summary": "Proposed foundational system; implementation not authorized.",
+  "title": "Historical library",
+  "summary": "FS-06: proposed foundational system; implementation not authorized.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
-  "idea_ids": [],
+  "idea_ids": [
+    "IDEA-000002"
+  ],
   "acceptance_criteria": [
     "Define and ratify subsystem contracts before implementation."
   ],

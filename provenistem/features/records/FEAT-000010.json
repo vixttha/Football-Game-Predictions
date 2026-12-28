@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
   "id": "FEAT-000010",
-  "title": "Roster eligibility",
-  "summary": "Proposed foundational system; implementation not authorized.",
+  "title": "Coaching engine",
+  "summary": "FS-10: proposed foundational system; implementation not authorized.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
-  "idea_ids": [],
+  "idea_ids": [
+    "IDEA-000006"
+  ],
   "acceptance_criteria": [
     "Define and ratify subsystem contracts before implementation."
   ],

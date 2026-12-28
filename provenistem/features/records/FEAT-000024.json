@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
   "id": "FEAT-000024",
-  "title": "Fatigue",
-  "summary": "Proposed foundational system; implementation not authorized.",
+  "title": "Environmental engine",
+  "summary": "FS-24: proposed foundational system; implementation not authorized.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
-  "idea_ids": [],
+  "idea_ids": [
+    "IDEA-000006"
+  ],
   "acceptance_criteria": [
     "Define and ratify subsystem contracts before implementation."
   ],

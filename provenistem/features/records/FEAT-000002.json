@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
   "id": "FEAT-000002",
-  "title": "Ingestion",
-  "summary": "Proposed foundational system; implementation not authorized.",
+  "title": "Data normalization",
+  "summary": "FS-02: proposed foundational system; implementation not authorized.",
   "kind": "capability",
   "lifecycle_status": "proposed",
   "implementation_status": "not_planned",
-  "idea_ids": [],
+  "idea_ids": [
+    "IDEA-000002"
+  ],
   "acceptance_criteria": [
     "Define and ratify subsystem contracts before implementation."
   ],
