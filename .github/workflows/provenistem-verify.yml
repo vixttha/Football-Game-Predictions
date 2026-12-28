@@ -8,6 +8,7 @@ permissions:
 jobs:
   verify:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
@@ -21,4 +22,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -B tools/library.py check
-      - run: python -B -m unittest discover -s tests
+      - name: Test pristine installed package
+        run: python -B ../planning/verify_package.py
