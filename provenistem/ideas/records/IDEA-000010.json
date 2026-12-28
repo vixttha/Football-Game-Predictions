@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000010",
+  "title": "Science",
+  "summary": "Approved planning requirements: Mandatory backtesting; no leakage; uncertainty intervals; benchmarks; predetermined rejection gates; immutable pregame receipts",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved foundational planning; planning/baseline.json"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "architecture"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}

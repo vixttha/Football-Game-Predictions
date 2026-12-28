@@ -1,0 +1,951 @@
+{
+  "status": "planning only; implementation prohibited",
+  "decisions": [
+    {
+      "id": "FGP-001",
+      "category": "Identity and scope",
+      "requirement": "Universal football intelligence",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-002",
+      "category": "Identity and scope",
+      "requirement": "American football",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-003",
+      "category": "Identity and scope",
+      "requirement": "NFL 32 teams",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-004",
+      "category": "Identity and scope",
+      "requirement": "independent league adapters",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-005",
+      "category": "Identity and scope",
+      "requirement": "Rust",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-006",
+      "category": "Identity and scope",
+      "requirement": "mechanical only",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-007",
+      "category": "Identity and scope",
+      "requirement": "MIT subject to licensing",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-008",
+      "category": "Identity and scope",
+      "requirement": "existing repository",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-009",
+      "category": "Data acquisition",
+      "requirement": "Automatic collection",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-010",
+      "category": "Data acquisition",
+      "requirement": "free data unless approved",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-011",
+      "category": "Data acquisition",
+      "requirement": "independent providers",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-012",
+      "category": "Data acquisition",
+      "requirement": "all reliable legally reusable seasons",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-013",
+      "category": "Data acquisition",
+      "requirement": "historical plays where available",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-014",
+      "category": "Data acquisition",
+      "requirement": "timestamped rosters",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-015",
+      "category": "Data acquisition",
+      "requirement": "public injuries",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-016",
+      "category": "Data acquisition",
+      "requirement": "coaching history",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-017",
+      "category": "Data acquisition",
+      "requirement": "weather and stadium",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-018",
+      "category": "Data acquisition",
+      "requirement": "reconcile conflicts",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-019",
+      "category": "Data acquisition",
+      "requirement": "explicit missing evidence",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-020",
+      "category": "Data acquisition",
+      "requirement": "cache where licensed",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-021",
+      "category": "Mechanical intelligence",
+      "requirement": "Handwritten mathematics",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-022",
+      "category": "Mechanical intelligence",
+      "requirement": "individual profiles",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-023",
+      "category": "Mechanical intelligence",
+      "requirement": "temporal updates",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-024",
+      "category": "Mechanical intelligence",
+      "requirement": "validated recency weighting",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-025",
+      "category": "Mechanical intelligence",
+      "requirement": "opponent strength",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-026",
+      "category": "Mechanical intelligence",
+      "requirement": "shrinkage",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-027",
+      "category": "Mechanical intelligence",
+      "requirement": "bounded statistical optimization",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-028",
+      "category": "Mechanical intelligence",
+      "requirement": "explainability",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-029",
+      "category": "Players",
+      "requirement": "Every rostered player",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-030",
+      "category": "Players",
+      "requirement": "independent backups",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-031",
+      "category": "Players",
+      "requirement": "rookie uncertainty",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-032",
+      "category": "Players",
+      "requirement": "position attributes",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-033",
+      "category": "Players",
+      "requirement": "workload",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-034",
+      "category": "Players",
+      "requirement": "evidence-supported fatigue",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-035",
+      "category": "Players",
+      "requirement": "substitutions",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-036",
+      "category": "Players",
+      "requirement": "supported matchups",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-037",
+      "category": "Players",
+      "requirement": "trades",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-038",
+      "category": "Players",
+      "requirement": "measurable chemistry",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-039",
+      "category": "Injuries",
+      "requirement": "Current injuries",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-040",
+      "category": "Injuries",
+      "requirement": "exclude inactive",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-041",
+      "category": "Injuries",
+      "requirement": "active limited inactive scenarios",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-042",
+      "category": "Injuries",
+      "requirement": "validated historical risk",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-043",
+      "category": "Injuries",
+      "requirement": "optional calibrated injury events",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-044",
+      "category": "Injuries",
+      "requirement": "validated reinjury only",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-045",
+      "category": "Injuries",
+      "requirement": "eligible replacements",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-046",
+      "category": "Injuries",
+      "requirement": "separate scenarios",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-047",
+      "category": "Football simulation",
+      "requirement": "Full games",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-048",
+      "category": "Football simulation",
+      "requirement": "every play",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-049",
+      "category": "Football simulation",
+      "requirement": "season rules",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-050",
+      "category": "Football simulation",
+      "requirement": "supported offensive formations",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-051",
+      "category": "Football simulation",
+      "requirement": "supported defensive formations",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-052",
+      "category": "Football simulation",
+      "requirement": "coaching",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-053",
+      "category": "Football simulation",
+      "requirement": "clock and timeouts",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-054",
+      "category": "Football simulation",
+      "requirement": "penalties",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-055",
+      "category": "Football simulation",
+      "requirement": "special teams",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-056",
+      "category": "Football simulation",
+      "requirement": "official overtime",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-057",
+      "category": "Football simulation",
+      "requirement": "validated weather",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-058",
+      "category": "Football simulation",
+      "requirement": "historical home advantage",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-059",
+      "category": "Fidelity",
+      "requirement": "Initial III",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-060",
+      "category": "Fidelity",
+      "requirement": "long-term IV",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-061",
+      "category": "Fidelity",
+      "requirement": "optional V",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-062",
+      "category": "Fidelity",
+      "requirement": "selectable fidelity",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-063",
+      "category": "Fidelity",
+      "requirement": "no silent degradation",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-064",
+      "category": "Fidelity",
+      "requirement": "deterministic streams",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-065",
+      "category": "Compute",
+      "requirement": "CPU first",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-066",
+      "category": "Compute",
+      "requirement": "multicore",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-067",
+      "category": "Compute",
+      "requirement": "configurable count",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-068",
+      "category": "Compute",
+      "requirement": "million default deep run",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-069",
+      "category": "Compute",
+      "requirement": "checkpoints",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-070",
+      "category": "Compute",
+      "requirement": "resource limits",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-071",
+      "category": "Compute",
+      "requirement": "Windows Linux macOS",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-072",
+      "category": "Compute",
+      "requirement": "free public runners",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-073",
+      "category": "Outputs",
+      "requirement": "Win loss tie",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-074",
+      "category": "Outputs",
+      "requirement": "exact score distributions",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-075",
+      "category": "Outputs",
+      "requirement": "supported player metrics",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-076",
+      "category": "Outputs",
+      "requirement": "first TD",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-077",
+      "category": "Outputs",
+      "requirement": "multiple TD",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-078",
+      "category": "Outputs",
+      "requirement": "quarters",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-079",
+      "category": "Outputs",
+      "requirement": "supported defensive metrics",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-080",
+      "category": "Outputs",
+      "requirement": "ten seeded replays",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-081",
+      "category": "Science",
+      "requirement": "Mandatory backtesting",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-082",
+      "category": "Science",
+      "requirement": "no leakage",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-083",
+      "category": "Science",
+      "requirement": "uncertainty intervals",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-084",
+      "category": "Science",
+      "requirement": "benchmarks",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-085",
+      "category": "Science",
+      "requirement": "predetermined rejection gates",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-086",
+      "category": "Science",
+      "requirement": "immutable pregame receipts",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-087",
+      "category": "Library",
+      "requirement": "SQLite",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-088",
+      "category": "Library",
+      "requirement": "Parquet",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-089",
+      "category": "Library",
+      "requirement": "JSON CSV HTML",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-090",
+      "category": "Library",
+      "requirement": "search and compare",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-091",
+      "category": "Interfaces",
+      "requirement": "CLI",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-092",
+      "category": "Interfaces",
+      "requirement": "dashboard",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-093",
+      "category": "Interfaces",
+      "requirement": "local-first API",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-094",
+      "category": "Live",
+      "requirement": "Later live support",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-095",
+      "category": "Live",
+      "requirement": "verified state updates",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-096",
+      "category": "Live",
+      "requirement": "hypothetical historical teams",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-097",
+      "category": "Privacy",
+      "requirement": "No private information in public repo",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-098",
+      "category": "Privacy",
+      "requirement": "offline core after sync",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-099",
+      "category": "Governance",
+      "requirement": "Single agent Head Worker Validate Internal Auditor Head",
+      "status": "approved"
+    },
+    {
+      "id": "FGP-100",
+      "category": "Governance",
+      "requirement": "separate branches triple verification explicit approval",
+      "status": "approved"
+    }
+  ],
+  "laws": [
+    {
+      "id": "LAW-001",
+      "requirement": "Mechanical intelligence: no LLM neural or generative prediction",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-002",
+      "requirement": "Evidence integrity: no fabricated facts",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-003",
+      "requirement": "Universal architecture: no team hardcoding",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-004",
+      "requirement": "Football integrity: applicable rules",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-005",
+      "requirement": "Reproducibility: identical supported inputs and seeds",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-006",
+      "requirement": "Statistical integrity: historical validation",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-007",
+      "requirement": "Uncertainty integrity: identify unsupported predictions",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-008",
+      "requirement": "Data independence: no mandatory provider",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-009",
+      "requirement": "Resource integrity: no paid resources without approval",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-010",
+      "requirement": "Privacy integrity: no private owner data",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-011",
+      "requirement": "Modular independence: independently testable replaceable systems",
+      "status": "approved"
+    },
+    {
+      "id": "LAW-012",
+      "requirement": "Verification integrity: evidence before completion",
+      "status": "approved"
+    }
+  ],
+  "architectures": [
+    {
+      "id": "FGP-ARCH-001",
+      "title": "Master architecture",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-002",
+      "title": "Evidence",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-003",
+      "title": "Data acquisition",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-004",
+      "title": "Historical intelligence",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-005",
+      "title": "Identity and registry",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-006",
+      "title": "Statistical intelligence",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-007",
+      "title": "Player",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-008",
+      "title": "Roster",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-009",
+      "title": "Injury",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-010",
+      "title": "Football rules",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-011",
+      "title": "Coaching",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-012",
+      "title": "Offense",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-013",
+      "title": "Defense",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-014",
+      "title": "Personnel and formations",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-015",
+      "title": "Matchups",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-016",
+      "title": "Special teams",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-017",
+      "title": "Environment and fatigue",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-018",
+      "title": "Game state",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-019",
+      "title": "Computation",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-020",
+      "title": "Prediction",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-021",
+      "title": "Scientific verification",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-022",
+      "title": "Storage",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-023",
+      "title": "Interface",
+      "status": "proposed"
+    },
+    {
+      "id": "FGP-ARCH-024",
+      "title": "Security and governance",
+      "status": "proposed"
+    }
+  ],
+  "systems": [
+    {
+      "id": "SYS-01",
+      "title": "Provider adapters",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-02",
+      "title": "Ingestion",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-03",
+      "title": "Provenance",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-04",
+      "title": "Conflict reconciliation",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-05",
+      "title": "Temporal snapshots",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-06",
+      "title": "Identity registry",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-07",
+      "title": "Historical store",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-08",
+      "title": "Team profiles",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-09",
+      "title": "Player profiles",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-10",
+      "title": "Roster eligibility",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-11",
+      "title": "Depth charts",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-12",
+      "title": "Injury scenarios",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-13",
+      "title": "Rules engine",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-14",
+      "title": "Coaching",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-15",
+      "title": "Play selection",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-16",
+      "title": "Passing",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-17",
+      "title": "Rushing",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-18",
+      "title": "Receiving",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-19",
+      "title": "Defense",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-20",
+      "title": "Personnel",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-21",
+      "title": "Matchups",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-22",
+      "title": "Special teams",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-23",
+      "title": "Environment",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-24",
+      "title": "Fatigue",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-25",
+      "title": "Clock and game state",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-26",
+      "title": "Random streams",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-27",
+      "title": "Parallel scheduler",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-28",
+      "title": "Checkpoint recovery",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-29",
+      "title": "Aggregation",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-30",
+      "title": "Backtesting",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-31",
+      "title": "Prediction library",
+      "status": "proposed inventory; not separately ratified"
+    },
+    {
+      "id": "SYS-32",
+      "title": "Interfaces and exports",
+      "status": "proposed inventory; not separately ratified"
+    }
+  ]
+}

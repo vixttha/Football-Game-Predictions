@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000013",
+  "title": "Live",
+  "summary": "Approved planning requirements: Later live support; verified state updates; hypothetical historical teams",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved foundational planning; planning/baseline.json"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "architecture"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}

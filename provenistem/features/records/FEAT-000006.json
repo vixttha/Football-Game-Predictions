@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000006",
+  "title": "Identity registry",
+  "summary": "Proposed foundational system; implementation not authorized.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [],
+  "acceptance_criteria": [
+    "Define and ratify subsystem contracts before implementation."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

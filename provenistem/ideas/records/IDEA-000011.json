@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000011",
+  "title": "Library",
+  "summary": "Approved planning requirements: SQLite; Parquet; JSON CSV HTML; search and compare",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved foundational planning; planning/baseline.json"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "architecture"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000004",
+  "title": "Players",
+  "summary": "Approved planning requirements: Every rostered player; independent backups; rookie uncertainty; position attributes; workload; evidence-supported fatigue; substitutions; supported matchups; trades; measurable chemistry",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved foundational planning; planning/baseline.json"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "architecture"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}

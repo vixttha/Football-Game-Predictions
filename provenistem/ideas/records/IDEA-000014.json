@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000014",
+  "title": "Privacy",
+  "summary": "Approved planning requirements: No private information in public repo; offline core after sync",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved foundational planning; planning/baseline.json"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "architecture"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}
