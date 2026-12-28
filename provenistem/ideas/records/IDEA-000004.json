@@ -6,9 +6,9 @@
   "kind": "architecture",
   "origin": {
     "created_by": "joint",
-    "source": "Owner-approved foundational planning; planning/baseline.json"
+    "source": "Owner-approved foundational planning; planning/baseline.json; exact approval timestamp unavailable"
   },
-  "lifecycle_status": "adopted",
+  "lifecycle_status": "captured",
   "implementation_status": "not_planned",
   "testing": {
     "status": "untested"
