@@ -1,0 +1,688 @@
+{
+  "status": "draft mapping",
+  "decisions": [
+    {
+      "id": "FGP-001",
+      "architectures": [
+        "FGP-ARCH-001"
+      ]
+    },
+    {
+      "id": "FGP-002",
+      "architectures": [
+        "FGP-ARCH-001"
+      ]
+    },
+    {
+      "id": "FGP-003",
+      "architectures": [
+        "FGP-ARCH-005"
+      ]
+    },
+    {
+      "id": "FGP-004",
+      "architectures": [
+        "FGP-ARCH-005"
+      ]
+    },
+    {
+      "id": "FGP-005",
+      "architectures": [
+        "FGP-ARCH-001"
+      ]
+    },
+    {
+      "id": "FGP-006",
+      "architectures": [
+        "FGP-ARCH-001"
+      ]
+    },
+    {
+      "id": "FGP-007",
+      "architectures": [
+        "FGP-ARCH-024"
+      ]
+    },
+    {
+      "id": "FGP-008",
+      "architectures": [
+        "FGP-ARCH-001"
+      ]
+    },
+    {
+      "id": "FGP-009",
+      "architectures": [
+        "FGP-ARCH-003"
+      ]
+    },
+    {
+      "id": "FGP-010",
+      "architectures": [
+        "FGP-ARCH-003",
+        "FGP-ARCH-024"
+      ]
+    },
+    {
+      "id": "FGP-011",
+      "architectures": [
+        "FGP-ARCH-003"
+      ]
+    },
+    {
+      "id": "FGP-012",
+      "architectures": [
+        "FGP-ARCH-003",
+        "FGP-ARCH-004"
+      ]
+    },
+    {
+      "id": "FGP-013",
+      "architectures": [
+        "FGP-ARCH-003",
+        "FGP-ARCH-004"
+      ]
+    },
+    {
+      "id": "FGP-014",
+      "architectures": [
+        "FGP-ARCH-004",
+        "FGP-ARCH-008"
+      ]
+    },
+    {
+      "id": "FGP-015",
+      "architectures": [
+        "FGP-ARCH-004",
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-016",
+      "architectures": [
+        "FGP-ARCH-004",
+        "FGP-ARCH-011"
+      ]
+    },
+    {
+      "id": "FGP-017",
+      "architectures": [
+        "FGP-ARCH-004",
+        "FGP-ARCH-017"
+      ]
+    },
+    {
+      "id": "FGP-018",
+      "architectures": [
+        "FGP-ARCH-002"
+      ]
+    },
+    {
+      "id": "FGP-019",
+      "architectures": [
+        "FGP-ARCH-002"
+      ]
+    },
+    {
+      "id": "FGP-020",
+      "architectures": [
+        "FGP-ARCH-003",
+        "FGP-ARCH-022"
+      ]
+    },
+    {
+      "id": "FGP-021",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-022",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-023",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-024",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-025",
+      "architectures": [
+        "FGP-ARCH-006",
+        "FGP-ARCH-015"
+      ]
+    },
+    {
+      "id": "FGP-026",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-027",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-028",
+      "architectures": [
+        "FGP-ARCH-006"
+      ]
+    },
+    {
+      "id": "FGP-029",
+      "architectures": [
+        "FGP-ARCH-005",
+        "FGP-ARCH-007"
+      ]
+    },
+    {
+      "id": "FGP-030",
+      "architectures": [
+        "FGP-ARCH-005",
+        "FGP-ARCH-007"
+      ]
+    },
+    {
+      "id": "FGP-031",
+      "architectures": [
+        "FGP-ARCH-007"
+      ]
+    },
+    {
+      "id": "FGP-032",
+      "architectures": [
+        "FGP-ARCH-007"
+      ]
+    },
+    {
+      "id": "FGP-033",
+      "architectures": [
+        "FGP-ARCH-007",
+        "FGP-ARCH-017"
+      ]
+    },
+    {
+      "id": "FGP-034",
+      "architectures": [
+        "FGP-ARCH-017"
+      ]
+    },
+    {
+      "id": "FGP-035",
+      "architectures": [
+        "FGP-ARCH-008",
+        "FGP-ARCH-014"
+      ]
+    },
+    {
+      "id": "FGP-036",
+      "architectures": [
+        "FGP-ARCH-013",
+        "FGP-ARCH-015"
+      ]
+    },
+    {
+      "id": "FGP-037",
+      "architectures": [
+        "FGP-ARCH-005"
+      ]
+    },
+    {
+      "id": "FGP-038",
+      "architectures": [
+        "FGP-ARCH-007",
+        "FGP-ARCH-015"
+      ]
+    },
+    {
+      "id": "FGP-039",
+      "architectures": [
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-040",
+      "architectures": [
+        "FGP-ARCH-008",
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-041",
+      "architectures": [
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-042",
+      "architectures": [
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-043",
+      "architectures": [
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-044",
+      "architectures": [
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-045",
+      "architectures": [
+        "FGP-ARCH-008",
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-046",
+      "architectures": [
+        "FGP-ARCH-009"
+      ]
+    },
+    {
+      "id": "FGP-047",
+      "architectures": [
+        "FGP-ARCH-012",
+        "FGP-ARCH-018"
+      ]
+    },
+    {
+      "id": "FGP-048",
+      "architectures": [
+        "FGP-ARCH-012"
+      ]
+    },
+    {
+      "id": "FGP-049",
+      "architectures": [
+        "FGP-ARCH-010",
+        "FGP-ARCH-018"
+      ]
+    },
+    {
+      "id": "FGP-050",
+      "architectures": [
+        "FGP-ARCH-012",
+        "FGP-ARCH-014"
+      ]
+    },
+    {
+      "id": "FGP-051",
+      "architectures": [
+        "FGP-ARCH-013",
+        "FGP-ARCH-014"
+      ]
+    },
+    {
+      "id": "FGP-052",
+      "architectures": [
+        "FGP-ARCH-011"
+      ]
+    },
+    {
+      "id": "FGP-053",
+      "architectures": [
+        "FGP-ARCH-010",
+        "FGP-ARCH-018"
+      ]
+    },
+    {
+      "id": "FGP-054",
+      "architectures": [
+        "FGP-ARCH-010"
+      ]
+    },
+    {
+      "id": "FGP-055",
+      "architectures": [
+        "FGP-ARCH-016"
+      ]
+    },
+    {
+      "id": "FGP-056",
+      "architectures": [
+        "FGP-ARCH-010",
+        "FGP-ARCH-018"
+      ]
+    },
+    {
+      "id": "FGP-057",
+      "architectures": [
+        "FGP-ARCH-017"
+      ]
+    },
+    {
+      "id": "FGP-058",
+      "architectures": [
+        "FGP-ARCH-017"
+      ]
+    },
+    {
+      "id": "FGP-059",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-060",
+      "architectures": [
+        "FGP-ARCH-014"
+      ]
+    },
+    {
+      "id": "FGP-061",
+      "architectures": [
+        "FGP-ARCH-014"
+      ]
+    },
+    {
+      "id": "FGP-062",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-063",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-064",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-065",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-066",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-067",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-068",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-069",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-070",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-071",
+      "architectures": [
+        "FGP-ARCH-019"
+      ]
+    },
+    {
+      "id": "FGP-072",
+      "architectures": [
+        "FGP-ARCH-019",
+        "FGP-ARCH-024"
+      ]
+    },
+    {
+      "id": "FGP-073",
+      "architectures": [
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-074",
+      "architectures": [
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-075",
+      "architectures": [
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-076",
+      "architectures": [
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-077",
+      "architectures": [
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-078",
+      "architectures": [
+        "FGP-ARCH-018",
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-079",
+      "architectures": [
+        "FGP-ARCH-013",
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-080",
+      "architectures": [
+        "FGP-ARCH-020"
+      ]
+    },
+    {
+      "id": "FGP-081",
+      "architectures": [
+        "FGP-ARCH-021"
+      ]
+    },
+    {
+      "id": "FGP-082",
+      "architectures": [
+        "FGP-ARCH-002",
+        "FGP-ARCH-021"
+      ]
+    },
+    {
+      "id": "FGP-083",
+      "architectures": [
+        "FGP-ARCH-020",
+        "FGP-ARCH-021"
+      ]
+    },
+    {
+      "id": "FGP-084",
+      "architectures": [
+        "FGP-ARCH-021"
+      ]
+    },
+    {
+      "id": "FGP-085",
+      "architectures": [
+        "FGP-ARCH-021"
+      ]
+    },
+    {
+      "id": "FGP-086",
+      "architectures": [
+        "FGP-ARCH-002",
+        "FGP-ARCH-021"
+      ]
+    },
+    {
+      "id": "FGP-087",
+      "architectures": [
+        "FGP-ARCH-022"
+      ]
+    },
+    {
+      "id": "FGP-088",
+      "architectures": [
+        "FGP-ARCH-022"
+      ]
+    },
+    {
+      "id": "FGP-089",
+      "architectures": [
+        "FGP-ARCH-022"
+      ]
+    },
+    {
+      "id": "FGP-090",
+      "architectures": [
+        "FGP-ARCH-022"
+      ]
+    },
+    {
+      "id": "FGP-091",
+      "architectures": [
+        "FGP-ARCH-023"
+      ]
+    },
+    {
+      "id": "FGP-092",
+      "architectures": [
+        "FGP-ARCH-023"
+      ]
+    },
+    {
+      "id": "FGP-093",
+      "architectures": [
+        "FGP-ARCH-023"
+      ]
+    },
+    {
+      "id": "FGP-094",
+      "architectures": [
+        "FGP-ARCH-023"
+      ]
+    },
+    {
+      "id": "FGP-095",
+      "architectures": [
+        "FGP-ARCH-023"
+      ]
+    },
+    {
+      "id": "FGP-096",
+      "architectures": [
+        "FGP-ARCH-023"
+      ]
+    },
+    {
+      "id": "FGP-097",
+      "architectures": [
+        "FGP-ARCH-002",
+        "FGP-ARCH-024"
+      ]
+    },
+    {
+      "id": "FGP-098",
+      "architectures": [
+        "FGP-ARCH-022",
+        "FGP-ARCH-024"
+      ]
+    },
+    {
+      "id": "FGP-099",
+      "architectures": [
+        "FGP-ARCH-001",
+        "FGP-ARCH-024"
+      ]
+    },
+    {
+      "id": "FGP-100",
+      "architectures": [
+        "FGP-ARCH-001",
+        "FGP-ARCH-024"
+      ]
+    }
+  ],
+  "laws": [
+    {
+      "id": "LAW-001",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-002",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-003",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-004",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-005",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-006",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-007",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-008",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-009",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-010",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-011",
+      "status": "cross-cutting; enforcement pending"
+    },
+    {
+      "id": "LAW-012",
+      "status": "cross-cutting; enforcement pending"
+    }
+  ]
+}
